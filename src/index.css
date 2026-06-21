@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+/* 1. Scrollbar ki overall width aur height set karne ke liye */
+::-webkit-scrollbar {
+  width: 8px;              /* Vertical scrollbar ki width */
+  height: 8px;             /* Horizontal scrollbar ki height */
+}
+
+/* 2. Scrollbar ka background track (jis par handle move karta hai) */
+::-webkit-scrollbar-track {
+  background: #111111;     /* Dark background jo aapki dark theme se match kare */
+  border-radius: 10px;
+}
+
+/* 3. Scrollbar ka drag handle (jisey pakad kar hum scroll karte hain) */
+::-webkit-scrollbar-thumb {
+  background: #ffffff;     /* White color jo notes se match karega */
+  border-radius: 10px;     /* Fully rounded corners */
+  border: 2px solid #111111; /* Track aur handle ke beech thodi space dikhane ke liye */
+}
+
+/* 4. Handle par hover karne par effect */
+::-webkit-scrollbar-thumb:hover {
+  background: #a3a3a3;     /* Gray color jab user scrollbar par cursor le jaye */
+}
